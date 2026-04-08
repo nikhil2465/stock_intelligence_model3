@@ -16,6 +16,11 @@ A professional, full-stack inventory management solution with artificial intelli
   - Stockout Risk Assessment - Predict when items will run out
   - Slow-Moving Item Detection - Identify products to promote or discontinue
   - High-Demand Item Analysis - Optimize stock for fast-moving items
+- **AI Analytics Dashboard**: Real-time AI insights and analysis
+  - Live AI recommendations via WebSocket
+  - Demand forecasting alerts
+  - Stock optimization suggestions
+  - Real-time performance monitoring
 
 ### Performance Analytics
 - **Sales Trend Analysis**: Month-over-month growth tracking
@@ -52,6 +57,7 @@ inventory-management-system/
 │   │   ├── StockIntelligence.jsx # AI recommendations & analysis
 │   │   ├── PerformanceAnalytics.jsx # Performance metrics & trends
 │   │   ├── Forecasting.jsx     # Demand forecasting
+│   │   ├── AIAnalytics.jsx     # Real-time AI analytics dashboard
 │   │   └── Settings.jsx        # Configuration & settings
 │   ├── utils/
 │   │   └── StockIntelligenceAI.js # Core AI analytics engine
@@ -65,6 +71,11 @@ inventory-management-system/
 ├── package.json               # Dependencies
 ├── vite.config.js            # Vite configuration
 └── README.md                 # This file
+
+ai-backend/                     # AI Analytics Backend
+├── main.py                     # FastAPI server with WebSocket support
+├── requirements.txt            # Python dependencies
+└── README.md                   # Backend documentation
 ```
 
 ## 🚀 Getting Started
@@ -72,6 +83,8 @@ inventory-management-system/
 ### Prerequisites
 - Node.js (v16 or higher)
 - npm or yarn package manager
+- Python 3.8+ (for AI backend)
+- pip package manager
 
 ### Installation
 
@@ -80,20 +93,30 @@ inventory-management-system/
 cd inventory-management-system
 ```
 
-2. Install dependencies:
+2. Install frontend dependencies:
 ```bash
 npm install
 ```
 
-3. Start the development server:
+3. Start the AI backend (in a separate terminal):
 ```bash
+cd ../ai-backend
+pip install -r requirements.txt
+python main.py
+```
+
+4. Start the frontend development server:
+```bash
+cd ../inventory-management-system
 npm run dev
 ```
 
-4. Open your browser and visit:
+5. Open your browser and visit:
 ```
 http://localhost:5174
 ```
+
+The AI backend will be available at `http://localhost:8001`
 
 ### Build for Production
 

@@ -9,6 +9,7 @@ import PerformanceAnalytics from './pages/PerformanceAnalytics';
 import Forecasting from './pages/Forecasting';
 import Settings from './pages/Settings';
 import StockSenseAI from './pages/StockSenseAI';
+import AIAnalytics from './pages/AIAnalytics';
 import './index.css';
 
 const routeTitleMap = {
@@ -19,6 +20,7 @@ const routeTitleMap = {
   '/forecasting': 'Forecasting',
   '/settings': 'Settings',
   '/stock-ai': 'StockSense AI',
+  '/ai-analytics': 'AI Analytics',
 };
 
 function RouteTitleSetter({ setCurrentPage }) {
@@ -50,6 +52,7 @@ function App() {
               <Route path="/forecasting" element={<Forecasting />} />
               <Route path="/settings" element={<Settings />} />
               <Route path="/stock-ai" element={<StockSenseAI />} />
+              <Route path="/ai-analytics" element={<AIAnalytics />} />
             </Routes>
           </div>
         </div>

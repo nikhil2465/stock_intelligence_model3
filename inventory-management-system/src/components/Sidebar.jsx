@@ -11,6 +11,7 @@ export default function Sidebar() {
     { label: 'Analytics', path: '/analytics', icon: '📈' },
     { label: 'Forecasting', path: '/forecasting', icon: '🎯' },
     { label: 'StockSense AI', path: '/stock-ai', icon: '🤖' },
+    { label: 'AI Analytics', path: '/ai-analytics', icon: '🔮' },
     { label: 'Settings', path: '/settings', icon: '⚙️' },
   ];
 

@@ -1,0 +1,714 @@
+2026-04-07 08:05:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:05:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:05:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:05:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:05:25 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:05:25 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:06:07 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:06:07 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:06:07 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:06:07 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:06:08 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:06:08 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:06:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:08 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:06:08 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:06:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:08 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:06:08 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:06:08 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:06:08 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:06:08 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:06:08 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:06:08 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:06:08 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:06:08 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:06:08 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:06:08 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:06:08 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:06:08 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:06:08 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:06:08 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:06:08 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:06:08 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:06:08 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:06:08 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:06:08 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:06:08 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:06:08 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:06:08 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:06:08 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:06:08 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:06:08 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:06:08 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:06:08 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:06:08 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.104:5000
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.104:5000
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 - [33mPress CTRL+C to quit[0m
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 - [33mPress CTRL+C to quit[0m
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:06:08 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:06:10 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:06:10 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:06:10 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:06:10 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:06:10 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:06:10 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:06:10 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:10 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:10 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:06:10 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:06:10 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:10 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:06:11 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:06:11 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:06:11 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:06:11 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:06:11 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:06:11 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:06:11 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:06:11 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:06:11 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:06:11 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:06:11 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:06:11 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:06:11 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:06:11 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:06:11 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:06:11 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:06:11 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:06:11 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:06:11 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:06:11 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:06:11 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:06:11 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:06:11 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:06:11 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:06:11 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:06:11 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:06:11 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:06:11 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:06:11 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:06:11 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:06:11 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:06:11 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:06:11 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:09:25 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\api\\routes.py', reloading
+2026-04-07 08:09:25 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\api\\routes.py', reloading
+2026-04-07 08:09:25 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:09:25 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:09:27 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:09:27 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:09:27 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:09:27 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:09:28 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:09:28 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:09:28 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:28 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:28 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:09:28 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:09:28 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:28 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:28 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:09:28 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:09:28 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:09:28 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:09:28 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:09:28 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:09:28 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:09:28 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:09:28 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:09:28 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:09:28 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:09:28 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:09:28 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:09:28 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:09:28 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:09:28 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:09:28 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:09:28 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:09:28 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:09:28 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:09:28 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:09:28 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:09:28 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:09:28 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:09:28 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:09:28 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:09:28 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:09:28 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:09:28 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:09:29 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:09:29 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:09:29 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:09:29 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:09:53 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:09:53 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:09:53 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:09:53 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:09:55 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:09:55 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:09:55 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:09:55 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:09:55 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:09:55 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:09:55 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:55 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:56 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:09:56 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:09:56 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:56 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:09:56 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:09:56 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:09:56 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:09:56 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:09:56 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:09:56 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:09:56 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:09:56 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:09:56 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:09:56 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:09:56 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:09:56 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:09:56 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:09:56 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:09:56 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:09:56 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:09:56 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:09:56 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:09:56 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:09:56 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:09:56 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:09:56 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:09:56 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:09:56 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:09:56 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:09:56 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:09:56 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:09:56 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:09:56 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:09:56 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:09:56 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:09:56 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:09:56 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:05 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:05 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:05 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:05 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:07 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:07 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:07 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:07 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:08 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:08 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:08 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:08 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:08 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:08 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:08 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:08 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:08 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:08 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:08 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:08 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:08 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:08 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:08 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:08 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:08 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:08 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:08 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:08 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:08 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:08 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:08 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:08 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:08 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:08 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:08 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:08 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:08 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:08 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:08 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:08 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:08 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:08 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:08 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:08 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:08 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:08 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:16 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:16 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:17 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:17 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:18 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:18 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:18 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:18 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:19 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:19 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:19 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:19 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:19 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:19 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:19 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:19 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:19 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:19 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:19 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:19 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:19 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:19 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:19 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:19 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:19 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:19 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:19 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:19 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:19 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:19 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:19 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:19 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:19 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:19 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:19 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:19 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:19 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:19 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:19 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:19 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:19 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:19 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:19 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:19 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:19 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:19 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:19 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:19 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:19 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:21 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:21 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:21 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:21 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:23 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:23 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:23 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:23 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:23 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:23 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:24 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:24 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:24 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:24 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:24 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:24 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:24 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:24 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:24 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:24 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:24 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:24 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:24 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:24 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:24 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:24 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:24 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:24 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:24 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:24 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:24 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:24 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:24 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:24 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:24 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:24 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:24 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:24 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:24 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:24 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:24 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:30 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:30 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\services\\bulk_sender.py', reloading
+2026-04-07 08:10:30 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:30 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:10:31 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:31 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:10:31 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:31 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:10:32 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:32 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:10:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:32 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:32 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:10:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:10:32 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:32 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:10:32 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:32 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:10:32 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:32 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:10:32 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:32 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:10:32 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:32 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:10:32 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:32 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:10:32 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:32 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:10:32 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:32 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:10:32 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:32 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:10:32 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:32 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:10:32 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:32 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:10:32 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:32 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:10:32 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:32 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:10:32 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:10:32 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:32 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:10:33 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:33 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:10:33 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:10:33 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:11:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:11:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:11:41 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:41] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:11:41 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:41] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:11:52 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.11924ff1c25e41d6a7f2703c
+2026-04-07 08:11:52 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.11924ff1c25e41d6a7f2703c
+2026-04-07 08:11:55 - core.google_sheets_handler - ERROR - append_message:91 - Google Sheets append error: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:55 - core.google_sheets_handler - ERROR - append_message:91 - Google Sheets append error: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:55 - api.routes - ERROR - send_message:101 - WhatsApp error: Failed to append to sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:55 - api.routes - ERROR - send_message:101 - WhatsApp error: Failed to append to sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:55 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:55] "[31m[1mPOST /api/message/send HTTP/1.1[0m" 400 -
+2026-04-07 08:11:55 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:55] "[31m[1mPOST /api/message/send HTTP/1.1[0m" 400 -
+2026-04-07 08:11:57 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.b1df7c5857cf40d0b421550f
+2026-04-07 08:11:57 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.b1df7c5857cf40d0b421550f
+2026-04-07 08:11:57 - core.google_sheets_handler - ERROR - append_message:91 - Google Sheets append error: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:57 - core.google_sheets_handler - ERROR - append_message:91 - Google Sheets append error: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:57 - api.routes - ERROR - send_message:101 - WhatsApp error: Failed to append to sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:57 - api.routes - ERROR - send_message:101 - WhatsApp error: Failed to append to sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY/values/Messages%21A1:append?valueInputOption=USER_ENTERED&alt=json returned "Unable to parse range: Messages!A1". Details: "Unable to parse range: Messages!A1">
+2026-04-07 08:11:57 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:57] "[31m[1mPOST /api/message/send HTTP/1.1[0m" 400 -
+2026-04-07 08:11:57 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:11:57] "[31m[1mPOST /api/message/send HTTP/1.1[0m" 400 -
+2026-04-07 08:12:29 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\api\\routes.py', reloading
+2026-04-07 08:12:29 - werkzeug - INFO - _log:97 -  * Detected change in 'C:\\whatsapp_automation_system\\api\\routes.py', reloading
+2026-04-07 08:12:30 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:12:30 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:12:31 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:12:31 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:12:31 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:12:31 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:12:32 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:12:32 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:12:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:12:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:12:32 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:12:32 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:12:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:12:32 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:12:32 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:12:32 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:12:32 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:12:32 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:12:32 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:12:32 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:12:32 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:12:32 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:12:32 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:12:32 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:12:32 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:12:32 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:12:32 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:12:32 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:12:32 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:12:32 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:12:32 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:12:32 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:12:32 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:12:32 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:12:32 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:12:32 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:12:32 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:12:32 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:12:32 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:12:32 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:12:32 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:12:32 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:12:32 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:12:32 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:12:32 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:12:32 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:12:32 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:12:39 - core.google_sheets_handler - INFO - create_sheet:210 - Sheet 'Messages' created
+2026-04-07 08:12:39 - core.google_sheets_handler - INFO - create_sheet:210 - Sheet 'Messages' created
+2026-04-07 08:12:39 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:12:39] "POST /api/setup/init-sheets HTTP/1.1" 200 -
+2026-04-07 08:12:39 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:12:39] "POST /api/setup/init-sheets HTTP/1.1" 200 -
+2026-04-07 08:12:46 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:12:46] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:12:46 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:12:46] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:13:20 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:13:20 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:13:20 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:13:20 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:13:20 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:13:20 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:13:21 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:21 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:21 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:13:21 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:13:21 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:21 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:21 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:13:21 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:13:21 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:13:21 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:13:21 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:13:21 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:13:21 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:13:21 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:13:21 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:13:21 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:13:21 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:13:21 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:13:21 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:13:21 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:13:21 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:13:21 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:13:21 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:13:21 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:13:21 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:13:21 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:13:21 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:13:21 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:13:21 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:13:21 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:13:21 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:13:21 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:13:21 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:13:21 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:13:21 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.104:5000
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.104:5000
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 - [33mPress CTRL+C to quit[0m
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 - [33mPress CTRL+C to quit[0m
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:13:21 - werkzeug - INFO - _log:97 -  * Restarting with stat
+2026-04-07 08:13:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:13:22 - __main__ - INFO - main:39 - Creating WhatsApp Automation System in development mode
+2026-04-07 08:13:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:13:22 - app - INFO - create_app:34 - Creating Flask app with development configuration
+2026-04-07 08:13:23 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:13:23 - core.whatsapp_client - INFO - __init__:28 - WhatsAppClient initialized in MOCK MODE (No API calls)
+2026-04-07 08:13:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:23 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:13:23 - core.google_sheets_handler - INFO - _authenticate:43 - Google Sheets authentication successful
+2026-04-07 08:13:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:23 - googleapiclient.discovery_cache - INFO - autodetect:49 - file_cache is only supported with oauth2client<4.0.0
+2026-04-07 08:13:23 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:13:23 - core.google_drive_handler - INFO - _authenticate:42 - Google Drive authentication successful
+2026-04-07 08:13:23 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:13:23 - app - INFO - create_app:58 - Flask app created successfully
+2026-04-07 08:13:23 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:49 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:13:23 - __main__ - INFO - main:50 - WhatsApp Automation System Starting
+2026-04-07 08:13:23 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:51 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:13:23 - __main__ - INFO - main:52 - Environment: development
+2026-04-07 08:13:23 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:13:23 - __main__ - INFO - main:53 - Host: 0.0.0.0
+2026-04-07 08:13:23 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:13:23 - __main__ - INFO - main:54 - Port: 5000
+2026-04-07 08:13:23 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:13:23 - __main__ - INFO - main:55 - Debug: True
+2026-04-07 08:13:23 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:13:23 - __main__ - INFO - main:56 - WhatsApp API URL: https://graph.instagram.com/v17.0
+2026-04-07 08:13:23 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:13:23 - __main__ - INFO - main:57 - Google Sheet ID: 1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY
+2026-04-07 08:13:23 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:13:23 - __main__ - INFO - main:58 - Google Drive Folder ID: 1N7T7dLo7kshJVJr2VH0daGid0nq0L8fG
+2026-04-07 08:13:23 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:13:23 - __main__ - INFO - main:59 - Rate Limiting Enabled: True
+2026-04-07 08:13:23 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:60 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:13:23 - __main__ - INFO - main:61 - Open http://0.0.0.0:5000 in your browser
+2026-04-07 08:13:23 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:13:23 - __main__ - INFO - main:62 - Webhook URL: http://0.0.0.0:5000/webhooks/whatsapp
+2026-04-07 08:13:23 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:63 - ============================================================
+2026-04-07 08:13:23 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:13:23 - __main__ - INFO - main:97 - Running in development mode with Flask development server
+2026-04-07 08:13:23 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:13:23 - werkzeug - WARNING - _log:97 -  * Debugger is active!
+2026-04-07 08:13:23 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:13:23 - werkzeug - INFO - _log:97 -  * Debugger PIN: 113-238-001
+2026-04-07 08:13:54 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:13:54] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:13:54 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:13:54] "GET /health HTTP/1.1" 200 -
+2026-04-07 08:14:10 - core.google_sheets_handler - ERROR - create_sheet:213 - Failed to create sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY:batchUpdate?alt=json returned "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.". Details: "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.">
+2026-04-07 08:14:10 - core.google_sheets_handler - ERROR - create_sheet:213 - Failed to create sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY:batchUpdate?alt=json returned "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.". Details: "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.">
+2026-04-07 08:14:10 - api.routes - INFO - initialize_sheets:368 - Sheet initialization: Failed to create sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY:batchUpdate?alt=json returned "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.". Details: "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.">
+2026-04-07 08:14:10 - api.routes - INFO - initialize_sheets:368 - Sheet initialization: Failed to create sheet: <HttpError 400 when requesting https://sheets.googleapis.com/v4/spreadsheets/1sKx-ooy2BJvt1dZMn0KSMN3XGTThz7I_DUtpBeiMIRY:batchUpdate?alt=json returned "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.". Details: "Invalid requests[0].addSheet: A sheet with the name "WhatsApp_Messages" already exists. Please enter another name.">
+2026-04-07 08:14:10 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:10] "POST /api/setup/init-sheets HTTP/1.1" 200 -
+2026-04-07 08:14:10 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:10] "POST /api/setup/init-sheets HTTP/1.1" 200 -
+2026-04-07 08:14:16 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.08f155fad31a4911830a587d
+2026-04-07 08:14:16 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543210 - ID: wamid.08f155fad31a4911830a587d
+2026-04-07 08:14:17 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:17 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:17 - api.routes - INFO - send_message:88 - Message sent to +919876543210
+2026-04-07 08:14:17 - api.routes - INFO - send_message:88 - Message sent to +919876543210
+2026-04-07 08:14:17 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:17] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:17 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:17] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:23 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:23] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 08:14:23 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:23] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 08:14:30 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:30] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:14:30 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:30] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:14:42 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543211 - ID: wamid.7d48e94d8d654529946f582e
+2026-04-07 08:14:42 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543211 - ID: wamid.7d48e94d8d654529946f582e
+2026-04-07 08:14:42 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:42 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:42 - api.routes - INFO - send_message:88 - Message sent to +919876543211
+2026-04-07 08:14:42 - api.routes - INFO - send_message:88 - Message sent to +919876543211
+2026-04-07 08:14:42 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:42] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:42 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:42] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:42 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543212 - ID: wamid.a45ccd81d8da43f788c7f9aa
+2026-04-07 08:14:42 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919876543212 - ID: wamid.a45ccd81d8da43f788c7f9aa
+2026-04-07 08:14:43 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:43 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:43 - api.routes - INFO - send_message:88 - Message sent to +919876543212
+2026-04-07 08:14:43 - api.routes - INFO - send_message:88 - Message sent to +919876543212
+2026-04-07 08:14:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:43] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:43] "POST /api/message/send HTTP/1.1" 200 -
+2026-04-07 08:14:46 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919999888877 - ID: wamid.77b274658ec0466799ad6471
+2026-04-07 08:14:46 - core.whatsapp_client - INFO - send_text_message:78 - [MOCK] Text message sent to +919999888877 - ID: wamid.77b274658ec0466799ad6471
+2026-04-07 08:14:47 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:47 - core.google_sheets_handler - INFO - append_message:87 - Message appended to WhatsApp_Messages
+2026-04-07 08:14:47 - api.routes - INFO - send_message:88 - Message sent to +919999888877
+2026-04-07 08:14:47 - api.routes - INFO - send_message:88 - Message sent to +919999888877
+2026-04-07 08:14:47 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:47] "POST /api/message/send?format=json HTTP/1.1" 200 -
+2026-04-07 08:14:47 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:47] "POST /api/message/send?format=json HTTP/1.1" 200 -
+2026-04-07 08:14:52 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:52] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:14:52 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:52] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:14:57 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:57] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:14:57 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:14:57] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:15:03 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:03] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:15:03 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:03] "GET /api/mock/messages HTTP/1.1" 200 -
+2026-04-07 08:15:11 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:11] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 08:15:11 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:11] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 08:15:16 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:16] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 08:15:16 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 08:15:16] "GET /api/message/history HTTP/1.1" 200 -
+2026-04-07 14:52:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:52:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:52:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:52:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:57:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:57:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:57:22 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:57:22] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:58:20 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:58:20] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:58:20 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:58:20] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:58:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:58:43] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:58:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:58:43] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:59:36 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:59:36] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:59:36 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:59:36] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:59:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:59:43] "GET /health HTTP/1.1" 200 -
+2026-04-07 14:59:43 - werkzeug - INFO - _log:97 - 127.0.0.1 - - [07/Apr/2026 14:59:43] "GET /health HTTP/1.1" 200 -
